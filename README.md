@@ -1,1 +1,64 @@
-# 2026_1_G8_NicolasAlejandro
+# Commandos git 
+- git clone URL 
+
+- git fetch
+- git pull
+
+- git add *
+- git commit -am "Descripcion"
+- git push
+
+- git branch dev1
+- git checkout dev1
+- git push -u origin dev1
+
+- git checkout main
+- git rebase main
+- Remover si hay error la carpeta rebase-merge en \.git
+- git commit -am "Descripcion"
+- git push origin HEAD:main
+
+- git checkout -- .
+
+- Remover todo lo de github
+- Control Panel\User Accounts\Credential Manager
+
+
+# Commandos dotnet 
+- dotnet run
+- dotnet build
+- dotnet restore
+- dotnet add package NAME --version NUMBER
+- dotnet remove package NAME
+
+- dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 9.0.3
+- dotnet add package Microsoft.EntityFrameworkCore.Tools --version 9.0.3
+- dotnet add package Newtonsoft.Json --version 13.0.3
+
+- dotnet remove package Newtonsoft.Json
+
+- Remover todo lo de github
+- Control Panel\User Accounts\Credential Manager
+
+# Proyectos
+-VsCode
+	dotnet new console -n Nombre
+
+- ASP.NET Core Web API
+	- No usar: configurar Https
+	- Use OpenAPI # Swagger
+
+	- Secrets: Click derecho en el proyecto->Manage User Secret
+- ASP.NET Core Web App (Razor Pages)
+	- No usar: configurar Https
+- Class Library
+- MSTest Test Project
+
+# Migration
+- View -> Other windows -> Package Manager Console
+- Seleccionar el proyecto que contenga la conexion y ejecutar
+- PM> Add-Migration migration1
+
+# Publicar pagina local
+- Folder | Carpeta
+- bin\Release\publish\
